@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://asmsamalqyny780-spec.github.io/riyadh-carpet-site/sitemap.xml
